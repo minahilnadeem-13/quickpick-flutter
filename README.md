@@ -1,17 +1,55 @@
-# quickpick
+# QuickPick
 
-A new Flutter project.
+A Flutter-based decision-making application that helps users make quick choices through an interactive shake-to-randomize experience. The app uses the device's accelerometer sensor to detect shake gestures and instantly select one option from a list.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Add multiple decision options
+- Shake device to randomly choose an option
+- Accelerometer-based interaction
+- Clean and responsive Flutter UI
+- Fast and lightweight experience
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Provider
+- sensors_plus
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/home.jpeg" width="260" alt="Home Screen">
+  <img src="assets/screenshots/result.jpeg" width="260" alt="Result Screen">
+</p>
+## Installation
+
+```bash
+git clone https://github.com/minahilnadeem-13/quickpick-flutter.git
+
+cd quickpick-flutter
+
+flutter pub get
+
+flutter run
+```
+
+## Project Structure
+
+```
+lib/
+├── main.dart
+├── screens/
+├── widgets/
+├── services/
+└── models/
+```
+
+## Author
+
+**Minahil Nadeem**
+
+UI/UX Designer & Flutter Developer
